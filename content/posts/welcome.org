@@ -1,0 +1,22 @@
+#+title: Bienvenido
+#+date: 2026-04-24T11:04:10-05:00
+#+draft: true
+#+tags[]:
+
+* Bienvenido
+
+Este es mi primer post usando **Org Mode** en Hugo.
+
+Aqui ire publicando todos mis proyectos para mantenerme actualizado.
+
+
+* Lista de cosas que me gustan
+
+- Org Mode
+- Emacs
+- Hugo
+
+* Código
+#+BEGIN_SRC bash
+echo "Hugo funciona perfecto con Org"
+#+END_SRC
